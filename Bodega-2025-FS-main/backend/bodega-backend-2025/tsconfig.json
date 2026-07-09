@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2020",
+    "sourceMap": true,
+    "outDir": "dist",
+    "esModuleInterop": true,
+    "typeRoots": ["node_modules/@types", "types"]
+  },
+  "include": ["src/**/*", "express.d.ts"],
+  "exclude": ["node_modules", "tests", "**/*.test.ts"],
+  "files": ["types.d.ts"]
+}
